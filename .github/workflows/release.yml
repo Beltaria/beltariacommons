@@ -56,6 +56,7 @@ jobs:
         with:
           name: maven
           path: staged/
+          retention-days: 1
           if-no-files-found: error
 
   # Seul job qui ecrit, et il n'execute aucun code du projet : il range les fichiers construits plus haut.
