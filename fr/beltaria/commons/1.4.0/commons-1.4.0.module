@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fr.beltaria",
+    "module": "commons",
+    "version": "1.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "commons-1.4.0.jar",
+          "url": "commons-1.4.0.jar",
+          "size": 53704,
+          "sha512": "f87467cad58c198d7c2f190d46bb4210bb31dfc041888745d242fc9627a63e9de35b72360da7f3c89fbccc0726bafeaf39884a840c6e2ea9cbc0ba425ebd322a",
+          "sha256": "bf0809a481ec2b30294d668ae499294d8f3c49d331837a0c0a3c1b30ca11be1f",
+          "sha1": "4d0a877aaf3d42b04b7df961d1d89e74ff110060",
+          "md5": "7c130e984ca2ca97d91537c64aa2be60"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "commons-1.4.0.jar",
+          "url": "commons-1.4.0.jar",
+          "size": 53704,
+          "sha512": "f87467cad58c198d7c2f190d46bb4210bb31dfc041888745d242fc9627a63e9de35b72360da7f3c89fbccc0726bafeaf39884a840c6e2ea9cbc0ba425ebd322a",
+          "sha256": "bf0809a481ec2b30294d668ae499294d8f3c49d331837a0c0a3c1b30ca11be1f",
+          "sha1": "4d0a877aaf3d42b04b7df961d1d89e74ff110060",
+          "md5": "7c130e984ca2ca97d91537c64aa2be60"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "commons-1.4.0-sources.jar",
+          "url": "commons-1.4.0-sources.jar",
+          "size": 32625,
+          "sha512": "addabc963316daa8ae1d8778622ddf6abb9fed1fa6660456dc7fd23320634904538ef1cbfcd4d7dc8320444c7fd5c136183973079e21a4edd8641ece8c627bf0",
+          "sha256": "90ecc0a4a109a27c92a65350b33a8788e3dba30bea65e5db53862170f7717d0e",
+          "sha1": "762beced11d4f6ac01c48f812a96ec4094deb8bc",
+          "md5": "200ae9856018639704b5859d3174ea8c"
+        }
+      ]
+    }
+  ]
+}
